@@ -19,12 +19,7 @@ LinkQR/
 ├── style.css
 └── script.js
 ```
-## 🌟 Future Improvements
 
-- Customize QR code colors
-- Add logo support
-- Generate QR codes for text and contact details
-- Provide multiple download formats
 
 ---
 
