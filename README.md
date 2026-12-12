@@ -19,19 +19,6 @@ LinkQR/
 ├── style.css
 └── script.js
 ```
-
-## 🔐 Privacy
-
-LinkQR processes URLs directly in your browser. It does not require an account, login, or backend server.
-
-## 🎯 Use Cases
-
-- Sharing website links
-- Creating QR codes for portfolios
-- Adding QR codes to business cards
-- Sharing project demos
-- Generating scannable links for posters and presentations
-
 ## 🌟 Future Improvements
 
 - Customize QR code colors
